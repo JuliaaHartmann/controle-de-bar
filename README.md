@@ -15,6 +15,12 @@ Todas as operações realizadas pelo sistema consideram o estabelecimento ao qua
 </p>
 
 <p align="center">
+  <a href="https://controle-de-bar-dotsisters-c5a3dng5a2b9gahm.canadacentral-01.azurewebsites.net/">
+    <img src="https://img.shields.io/badge/🌐_ACESSAR_APLICAÇÃO_PUBLICADA-4169A1?style=for-the-badge" alt="Acessar aplicação publicada">
+  </a>
+</p>
+
+<p align="center">
   <img src="./.docs/home.gif" alt="Demonstração da aplicação Controle de Bar" width="850">
 </p>
 
@@ -248,14 +254,6 @@ dotnet restore
 ```bash
 dotnet run --project ControleDeBar.WebApp
 ```
-
----
-
-## 🌐 Aplicação publicada
-
-A aplicação está hospedada na Microsoft Azure.
-
-**[Acessar Controle de Bar](https://controle-de-bar-dotsisters-c5a3dng5a2b9gahm.canadacentral-01.azurewebsites.net/)**
 
 ---
 
